@@ -1,0 +1,29 @@
+{
+  "users": {},
+  "roleta": [],
+  "dgPosts": {
+    "1479715444284985374": {
+      "tier": "1",
+      "local": "Morgana",
+      "fee": "Grátis",
+      "callLink": "https://discord.gg/cuHQGAwt",
+      "participantes": "4",
+      "roleList": [
+        "TANK",
+        "HEAL",
+        "SC",
+        "DPS MANA"
+      ],
+      "creatorId": "505901197484621846",
+      "roles": {
+        "TANK": null,
+        "HEAL": null,
+        "SC": null,
+        "DPS MANA": null
+      },
+      "channelId": "1479712768515903548",
+      "guildId": "1479691998414766161",
+      "messageId": "1479715444284985374"
+    }
+  }
+}
